@@ -11,7 +11,7 @@
 <a href="https://github.com/Arfathulla">
 <img src="https://img.shields.io/badge/GitHub-Arfathulla-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF"/>
 </a>
-<a href="https://www.linkedin.com/in/arfath-a-s-37b1a732a">
+<a href="https://www.linkedin.com/in/arfath-37b1a732a">
 <img src="https://img.shields.io/badge/LinkedIn-Arfath%20AS-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
