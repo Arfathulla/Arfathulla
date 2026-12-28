@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Animated footer wave">
+  <defs>
+    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0077B6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.72"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="130" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .ftext {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #F8FAFC;
+      letter-spacing: 0.4px;
+    }
+    .wA { animation: moveA 14s linear infinite; }
+    .wB { animation: moveB 10s linear infinite; }
+    @keyframes moveA {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes moveB {
+      0%   { transform: translateX(-600px); }
+      100% { transform: translateX(0); }
+    }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="1200" height="130" fill="#0D1117" fill-opacity="0"/>
+
+    <!-- Stars -->
+    <circle cx="140" cy="22" r="1.8" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="370" cy="14" r="1.6" fill="#A78BFA">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="830" cy="18" r="1.8" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="26" r="1.5" fill="#E0F2FE">
+      <animate attributeName="opacity" values="0.8;0.15;0.8" dur="4.0s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Back Wave -->
+    <g class="wA">
+      <path d="M0 58 Q 150 22 300 58 T 600 58 T 900 58 T 1200 58 T 1500 58 T 1800 58 V 130 H 0 Z" fill="url(#fw1)"/>
+    </g>
+
+    <!-- Front Wave -->
+    <g class="wB">
+      <path d="M0 74 Q 150 102 300 74 T 600 74 T 900 74 T 1200 74 T 1500 74 T 1800 74 V 130 H 0 Z" fill="url(#fw2)"/>
+    </g>
+
+    <!-- Footer Text -->
+    <text x="600" y="106" text-anchor="middle" class="ftext">Thanks for visiting — let&apos;s build something meaningful together!</text>
+  </g>
+</svg>
