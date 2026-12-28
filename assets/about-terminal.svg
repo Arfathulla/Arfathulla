@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" width="600" height="282" role="img" aria-label="Arfath.java animated developer card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="0" y="0" width="600" height="282" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+    }
+    .header-title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      fill: #94A3B8;
+      letter-spacing: 0.4px;
+    }
+    .kw { fill: #C084FC; font-weight: 600; }
+    .cls { fill: #38BDF8; font-weight: 600; }
+    .type { fill: #67E8F9; }
+    .var { fill: #E2E8F0; }
+    .str { fill: #86EFAC; }
+    .bool { fill: #FB923C; font-weight: 600; }
+    .pun { fill: #94A3B8; }
+    .cmt { fill: #64748B; font-style: italic; }
+    .lno { fill: #475569; font-size: 12px; }
+
+    .l1 { opacity: 0; animation: show 0.5s ease forwards 0.15s; }
+    .l2 { opacity: 0; animation: show 0.5s ease forwards 0.45s; }
+    .l3 { opacity: 0; animation: show 0.5s ease forwards 0.75s; }
+    .l4 { opacity: 0; animation: show 0.5s ease forwards 1.05s; }
+    .l5 { opacity: 0; animation: show 0.5s ease forwards 1.35s; }
+    .l6 { opacity: 0; animation: show 0.5s ease forwards 1.65s; }
+    .l7 { opacity: 0; animation: show 0.5s ease forwards 1.95s; }
+    .l8 { opacity: 0; animation: show 0.5s ease forwards 2.25s; }
+    .l9 { opacity: 0; animation: show 0.5s ease forwards 2.55s; }
+
+    @keyframes show {
+      from { opacity: 0; transform: translateX(-6px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+
+    .cursor {
+      animation: blink 1.05s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .status-pulse {
+      animation: spulse 2.2s ease-in-out infinite;
+    }
+    @keyframes spulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    <!-- Window Body -->
+    <rect x="0" y="0" width="600" height="282" fill="url(#termBg)"/>
+
+    <!-- Title Bar -->
+    <rect x="0" y="0" width="600" height="36" fill="#161B22"/>
+    <line x1="0" y1="36" x2="600" y2="36" stroke="#30363D" stroke-width="1"/>
+
+    <!-- Window Dots -->
+    <circle cx="20" cy="18" r="5.5" fill="#FF5F56"/>
+    <circle cx="38" cy="18" r="5.5" fill="#FFBD2E"/>
+    <circle cx="56" cy="18" r="5.5" fill="#27C93F"/>
+
+    <!-- File Name -->
+    <text x="300" y="22" text-anchor="middle" class="header-title">Arfath.java — ~/workspace</text>
+
+    <!-- Status Badge -->
+    <circle cx="516" cy="18" r="3.5" fill="#22C55E" class="status-pulse"/>
+    <text x="525" y="21.5" font-family="ui-monospace, monospace" font-size="10.5" fill="#86EFAC">LIVE</text>
+
+    <!-- Code Lines -->
+    <g class="mono l1">
+      <text x="18" y="66" class="lno">1</text>
+      <text x="42" y="66"><tspan class="kw">public class</tspan> <tspan class="cls">Arfath</tspan> <tspan class="pun">{</tspan></text>
+    </g>
+
+    <g class="mono l2">
+      <text x="18" y="90" class="lno">2</text>
+      <text x="58" y="90"><tspan class="type">String</tspan> <tspan class="var">role</tspan> <tspan class="pun">=</tspan> <tspan class="str">&quot;Java &amp; Spring Boot Developer&quot;</tspan><tspan class="pun">;</tspan></text>
+    </g>
+
+    <g class="mono l3">
+      <text x="18" y="114" class="lno">3</text>
+      <text x="58" y="114"><tspan class="type">String</tspan> <tspan class="var">college</tspan> <tspan class="pun">=</tspan> <tspan class="str">&quot;UVCE • B.E. CSE &apos;28&quot;</tspan><tspan class="pun">;</tspan></text>
+    </g>
+
+    <g class="mono l4">
+      <text x="18" y="138" class="lno">4</text>
+      <text x="58" y="138"><tspan class="type">String[]</tspan> <tspan class="var">backend</tspan> <tspan class="pun">=</tspan> <tspan class="pun">{</tspan> <tspan class="str">&quot;Spring Boot&quot;</tspan><tspan class="pun">,</tspan> <tspan class="str">&quot;Security&quot;</tspan><tspan class="pun">,</tspan> <tspan class="str">&quot;JPA&quot;</tspan> <tspan class="pun">};</tspan></text>
+    </g>
+
+    <g class="mono l5">
+      <text x="18" y="162" class="lno">5</text>
+      <text x="58" y="162"><tspan class="type">String[]</tspan> <tspan class="var">tools</tspan> <tspan class="pun">=</tspan> <tspan class="pun">{</tspan> <tspan class="str">&quot;MySQL&quot;</tspan><tspan class="pun">,</tspan> <tspan class="str">&quot;Docker&quot;</tspan><tspan class="pun">,</tspan> <tspan class="str">&quot;Flyway&quot;</tspan><tspan class="pun">,</tspan> <tspan class="str">&quot;Git&quot;</tspan> <tspan class="pun">};</tspan></text>
+    </g>
+
+    <g class="mono l6">
+      <text x="18" y="186" class="lno">6</text>
+      <text x="58" y="186"><tspan class="type">String</tspan> <tspan class="var">exploring</tspan> <tspan class="pun">=</tspan> <tspan class="str">&quot;System Design, AWS &amp; AI&quot;</tspan><tspan class="pun">;</tspan></text>
+    </g>
+
+    <g class="mono l7">
+      <text x="18" y="210" class="lno">7</text>
+      <text x="58" y="210"><tspan class="type">boolean</tspan> <tspan class="var">alwaysLearning</tspan> <tspan class="pun">=</tspan> <tspan class="bool">true</tspan><tspan class="pun">;</tspan> <tspan class="cmt">// forever</tspan></text>
+    </g>
+
+    <g class="mono l8">
+      <text x="18" y="234" class="lno">8</text>
+      <text x="42" y="234" class="pun">}</text>
+    </g>
+
+    <!-- Bottom prompt bar -->
+    <rect x="0" y="248" width="600" height="34" fill="#0B1120"/>
+    <line x1="0" y1="248" x2="600" y2="248" stroke="#1E293B" stroke-width="1"/>
+    <g class="mono l9">
+      <text x="18" y="270"><tspan fill="#00D4FF">$ </tspan><tspan fill="#CBD5E1">mvn spring-boot:run</tspan><tspan fill="#86EFAC">  → Ready to collaborate!</tspan></text>
+      <rect x="412" y="257" width="8" height="15" rx="1" fill="#00D4FF" class="cursor"/>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="598.5" height="280.5" rx="13.25" fill="none" stroke="url(#termBorder)" stroke-width="1.5"/>
+</svg>

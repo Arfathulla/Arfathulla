@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 22" width="1200" height="22" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00D4FF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#7C3AED" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="lineClip">
+      <rect x="60" y="8" width="1080" height="6" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base Track -->
+  <rect x="60" y="10" width="1080" height="2" rx="1" fill="url(#track)"/>
+
+  <!-- Sweeping Energy Pulse -->
+  <g clip-path="url(#lineClip)">
+    <rect x="-320" y="9" width="320" height="4" rx="2" fill="url(#pulse)">
+      <animate attributeName="x" values="-320;1200" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Center Diamond Spark -->
+  <g transform="translate(600, 11)">
+    <rect x="-4" y="-4" width="8" height="8" rx="1" transform="rotate(45)" fill="#00D4FF">
+      <animate attributeName="fill" values="#00D4FF;#A78BFA;#38BDF8;#00D4FF" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
