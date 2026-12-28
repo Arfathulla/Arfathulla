@@ -61,7 +61,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=mysql,postgresql&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark&perline=8" />
 
 </div>
 
