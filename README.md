@@ -72,12 +72,7 @@
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,javascript&theme=dark"/>
-</p>
 
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
 
 ### 🗄️ Database Management
 
@@ -89,7 +84,6 @@
 - SQL
 - Database Design
 - Joins and Subqueries
-- CRUD Operations
 - JDBC Connectivity
 
 ### 🔧 Development Tools
@@ -98,11 +92,6 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman&theme=dark"/>
 </p>
 
-- Git & GitHub
-- IntelliJ IDEA
-- Visual Studio Code
-- Postman
-- Maven
 
 ---
 
